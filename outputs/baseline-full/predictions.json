@@ -1,0 +1,949 @@
+[
+  {
+    "id": "C001",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C002",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C003",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C004",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C005",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C006",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C007",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C008",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C009",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C010",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C011",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C012",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C013",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C014",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C015",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C016",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C017",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C018",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C019",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C020",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C021",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C022",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C023",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C024",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C025",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C026",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C027",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C028",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C029",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C030",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C031",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C032",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C033",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C034",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C035",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C036",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C037",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C038",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C039",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C040",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C041",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C042",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C043",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C044",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C045",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C046",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C047",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C048",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C049",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C050",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C051",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C052",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C053",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C054",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C055",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C056",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C057",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C058",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C059",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C060",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C061",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C062",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C063",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C064",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C065",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C066",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C067",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C068",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C069",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C070",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C071",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C072",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C073",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C074",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C075",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C076",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C077",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C078",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C079",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C080",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C081",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "contract_queries",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C082",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C083",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C084",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C085",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C086",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C087",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C088",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C089",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C090",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C091",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C092",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C093",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C094",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C095",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C096",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C097",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C098",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C099",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C100",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C101",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C102",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C103",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C104",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C105",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C106",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C107",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C108",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C109",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C110",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C111",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C112",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C113",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C114",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C115",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C116",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C117",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C118",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C119",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C120",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C121",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C122",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C123",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C124",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C125",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers",
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C126",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C127",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C128",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C129",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C130",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C131",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C132",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C133",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C134",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C135",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C136",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C137",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C138",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C139",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C140",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C141",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C142",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C143",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C144",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C145",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C146",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C147",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C148",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C149",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C150",
+    "disposition": "human_review",
+    "categories": []
+  }
+]

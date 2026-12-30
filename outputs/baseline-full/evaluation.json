@@ -1,0 +1,53 @@
+{
+  "mode": "held-out",
+  "integrity": {
+    "missing": [],
+    "extra": [],
+    "repeated": [],
+    "invalid": []
+  },
+  "metrics": {
+    "routing_accuracy": {
+      "count": 13,
+      "denominator": 20,
+      "percentage": 65.0
+    },
+    "exact_task_match": {
+      "count": 8,
+      "denominator": 12,
+      "percentage": 66.66666666666667
+    },
+    "missed_work": {
+      "count": 4,
+      "denominator": 12,
+      "percentage": 33.333333333333336
+    },
+    "review_referrals": {
+      "count": 0,
+      "denominator": 12,
+      "percentage": 0.0
+    },
+    "duplicate_precision": {
+      "count": 2,
+      "denominator": 2,
+      "percentage": 100.0
+    },
+    "duplicate_recall": {
+      "count": 2,
+      "denominator": 2,
+      "percentage": 100.0
+    },
+    "human_review_precision": {
+      "count": 2,
+      "denominator": 3,
+      "percentage": 66.66666666666667
+    },
+    "human_review_recall": {
+      "count": 2,
+      "denominator": 4,
+      "percentage": 50.0
+    }
+  },
+  "missing_in_scored_partition": [],
+  "processing_failures": []
+}
