@@ -1,0 +1,1344 @@
+{
+  "status": "completed",
+  "mode": "full",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "prompt_variant": "uncertainty_check",
+  "prompt_sha256": "b5f32c352ab752af2d2a147d06f31e7275cdcba9514f7d1a35a2c665e964d858",
+  "started_at": "2026-12-30T12:35:42+00:00",
+  "elapsed_seconds": 271.301,
+  "counts": {
+    "arrivals": 150,
+    "selected": 150,
+    "predictions": 149,
+    "duplicates": 5,
+    "model_calls": 145,
+    "failures": 1
+  },
+  "token_totals": {
+    "input_tokens": 240069,
+    "cached_input_tokens": 102232,
+    "output_tokens": 3226,
+    "reasoning_tokens": 291
+  },
+  "calls_without_token_count": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "duplicates": {
+    "C002": "C001",
+    "C005": "C004",
+    "C007": "C006",
+    "C032": "C031",
+    "C058": "C057"
+  },
+  "calls": [
+    {
+      "id": "C001",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.092,
+      "input_tokens": 903,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C003",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.52,
+      "input_tokens": 2999,
+      "cached_input_tokens": 2470,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C004",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.829,
+      "input_tokens": 1101,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C006",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.725,
+      "input_tokens": 1564,
+      "cached_input_tokens": 1035,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C008",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 3.575,
+      "input_tokens": 1268,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C009",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.481,
+      "input_tokens": 1323,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C010",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.628,
+      "input_tokens": 2129,
+      "cached_input_tokens": 1600,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C011",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.673,
+      "input_tokens": 1389,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C012",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.659,
+      "input_tokens": 1507,
+      "cached_input_tokens": 0,
+      "output_tokens": 41,
+      "reasoning_tokens": 20
+    },
+    {
+      "id": "C013",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.252,
+      "input_tokens": 1569,
+      "cached_input_tokens": 1040,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C014",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.728,
+      "input_tokens": 1647,
+      "cached_input_tokens": 1118,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C015",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.826,
+      "input_tokens": 1310,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C016",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.508,
+      "input_tokens": 1351,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C017",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.615,
+      "input_tokens": 1291,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C018",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.79,
+      "input_tokens": 1336,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "reasoning_tokens": 10
+    },
+    {
+      "id": "C019",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.434,
+      "input_tokens": 1423,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C020",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 3.078,
+      "input_tokens": 1275,
+      "cached_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_tokens": 21
+    },
+    {
+      "id": "C021",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.763,
+      "input_tokens": 1175,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C022",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.67,
+      "input_tokens": 1198,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C023",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.695,
+      "input_tokens": 2227,
+      "cached_input_tokens": 1698,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C024",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.742,
+      "input_tokens": 1952,
+      "cached_input_tokens": 1423,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C025",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.64,
+      "input_tokens": 1051,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C026",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.568,
+      "input_tokens": 1425,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C027",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.858,
+      "input_tokens": 2484,
+      "cached_input_tokens": 1955,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C028",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.871,
+      "input_tokens": 2293,
+      "cached_input_tokens": 1764,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C029",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.77,
+      "input_tokens": 1812,
+      "cached_input_tokens": 1283,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C030",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.973,
+      "input_tokens": 1418,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "reasoning_tokens": 10
+    },
+    {
+      "id": "C031",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.577,
+      "input_tokens": 1697,
+      "cached_input_tokens": 1168,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C033",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.726,
+      "input_tokens": 2945,
+      "cached_input_tokens": 2416,
+      "output_tokens": 39,
+      "reasoning_tokens": 18
+    },
+    {
+      "id": "C034",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.331,
+      "input_tokens": 1119,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C035",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.747,
+      "input_tokens": 1137,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C036",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.867,
+      "input_tokens": 1623,
+      "cached_input_tokens": 1094,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C037",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.253,
+      "input_tokens": 1316,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C038",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.32,
+      "input_tokens": 1035,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C039",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.751,
+      "input_tokens": 1402,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C040",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.631,
+      "input_tokens": 1948,
+      "cached_input_tokens": 1419,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C041",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.557,
+      "input_tokens": 1374,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C042",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.554,
+      "input_tokens": 1728,
+      "cached_input_tokens": 1199,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C043",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.918,
+      "input_tokens": 1680,
+      "cached_input_tokens": 1151,
+      "output_tokens": 34,
+      "reasoning_tokens": 13
+    },
+    {
+      "id": "C044",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.055,
+      "input_tokens": 1806,
+      "cached_input_tokens": 1277,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C045",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.9,
+      "input_tokens": 1100,
+      "cached_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_tokens": 20
+    },
+    {
+      "id": "C046",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.4,
+      "input_tokens": 1588,
+      "cached_input_tokens": 1059,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C047",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.47,
+      "input_tokens": 3124,
+      "cached_input_tokens": 2595,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C048",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.131,
+      "input_tokens": 1216,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C049",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.581,
+      "input_tokens": 1792,
+      "cached_input_tokens": 1263,
+      "output_tokens": 43,
+      "reasoning_tokens": 21
+    },
+    {
+      "id": "C050",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.731,
+      "input_tokens": 1298,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C051",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.79,
+      "input_tokens": 1149,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C052",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.748,
+      "input_tokens": 1751,
+      "cached_input_tokens": 1222,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C053",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.706,
+      "input_tokens": 1114,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C054",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.824,
+      "input_tokens": 1468,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C055",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.715,
+      "input_tokens": 5293,
+      "cached_input_tokens": 4764,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C056",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.543,
+      "input_tokens": 1783,
+      "cached_input_tokens": 1254,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C057",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.608,
+      "input_tokens": 1070,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C059",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 3.423,
+      "input_tokens": 1270,
+      "cached_input_tokens": 0,
+      "output_tokens": 32,
+      "reasoning_tokens": 11
+    },
+    {
+      "id": "C060",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.814,
+      "input_tokens": 2654,
+      "cached_input_tokens": 2125,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C061",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.765,
+      "input_tokens": 3761,
+      "cached_input_tokens": 3232,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C062",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.702,
+      "input_tokens": 3002,
+      "cached_input_tokens": 2473,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C063",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.667,
+      "input_tokens": 1398,
+      "cached_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C064",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.865,
+      "input_tokens": 1204,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C065",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.887,
+      "input_tokens": 788,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C066",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.086,
+      "input_tokens": 1490,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "reasoning_tokens": 11
+    },
+    {
+      "id": "C067",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.616,
+      "input_tokens": 1493,
+      "cached_input_tokens": 0,
+      "output_tokens": 37,
+      "reasoning_tokens": 14
+    },
+    {
+      "id": "C068",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.629,
+      "input_tokens": 1522,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C069",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.587,
+      "input_tokens": 1562,
+      "cached_input_tokens": 1033,
+      "output_tokens": 24,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C070",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.811,
+      "input_tokens": 1682,
+      "cached_input_tokens": 1153,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C071",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.386,
+      "input_tokens": 914,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C072",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.195,
+      "input_tokens": 1230,
+      "cached_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C073",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.746,
+      "input_tokens": 2977,
+      "cached_input_tokens": 2448,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C074",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.51,
+      "input_tokens": 1117,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C075",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.611,
+      "input_tokens": 4670,
+      "cached_input_tokens": 4141,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C076",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.69,
+      "input_tokens": 1021,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C077",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.51,
+      "input_tokens": 943,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C078",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.752,
+      "input_tokens": 940,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C079",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.783,
+      "input_tokens": 985,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C080",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.352,
+      "input_tokens": 1851,
+      "cached_input_tokens": 1322,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C081",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.107,
+      "input_tokens": 1237,
+      "cached_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C082",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.015,
+      "input_tokens": 3278,
+      "cached_input_tokens": 2749,
+      "output_tokens": 24,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C083",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.495,
+      "input_tokens": 1542,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C084",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.785,
+      "input_tokens": 1509,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C085",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.435,
+      "input_tokens": 1213,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C086",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.651,
+      "input_tokens": 2113,
+      "cached_input_tokens": 1584,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C087",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.75,
+      "input_tokens": 846,
+      "cached_input_tokens": 0,
+      "output_tokens": 32,
+      "reasoning_tokens": 9
+    },
+    {
+      "id": "C088",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.761,
+      "input_tokens": 919,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C089",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.069,
+      "input_tokens": 1875,
+      "cached_input_tokens": 1346,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C090",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.489,
+      "input_tokens": 1350,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C091",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.833,
+      "input_tokens": 1320,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C092",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.362,
+      "input_tokens": 1224,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C093",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.966,
+      "input_tokens": 4351,
+      "cached_input_tokens": 3822,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C094",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.738,
+      "input_tokens": 4625,
+      "cached_input_tokens": 4096,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C095",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.674,
+      "input_tokens": 1217,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C096",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.052,
+      "input_tokens": 1093,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C097",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 3.2,
+      "input_tokens": 847,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C098",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.659,
+      "input_tokens": 1500,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C099",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.687,
+      "input_tokens": 1172,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C100",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.815,
+      "input_tokens": 1429,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C101",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.701,
+      "input_tokens": 3369,
+      "cached_input_tokens": 2840,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C102",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.955,
+      "input_tokens": 1813,
+      "cached_input_tokens": 1284,
+      "output_tokens": 32,
+      "reasoning_tokens": 11
+    },
+    {
+      "id": "C103",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.803,
+      "input_tokens": 1091,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C104",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.14,
+      "input_tokens": 1149,
+      "cached_input_tokens": 0,
+      "output_tokens": 40,
+      "reasoning_tokens": 19
+    },
+    {
+      "id": "C105",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.796,
+      "input_tokens": 1687,
+      "cached_input_tokens": 1158,
+      "output_tokens": 34,
+      "reasoning_tokens": 11
+    },
+    {
+      "id": "C106",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.484,
+      "input_tokens": 1088,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C107",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.395,
+      "input_tokens": 1169,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C108",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.534,
+      "input_tokens": 1290,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C109",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.754,
+      "input_tokens": 1294,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C110",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.771,
+      "input_tokens": 1444,
+      "cached_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C111",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.724,
+      "input_tokens": 2115,
+      "cached_input_tokens": 1586,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C112",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.92,
+      "input_tokens": 1262,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C113",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.717,
+      "input_tokens": 1086,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C114",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.031,
+      "input_tokens": 858,
+      "cached_input_tokens": 0,
+      "output_tokens": 32,
+      "reasoning_tokens": 11
+    },
+    {
+      "id": "C115",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.53,
+      "input_tokens": 2133,
+      "cached_input_tokens": 1604,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C116",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.511,
+      "input_tokens": 2300,
+      "cached_input_tokens": 1771,
+      "output_tokens": 24,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C117",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.68,
+      "input_tokens": 2556,
+      "cached_input_tokens": 2027,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C118",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.688,
+      "input_tokens": 1885,
+      "cached_input_tokens": 1356,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C119",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.78,
+      "input_tokens": 1160,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C120",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.392,
+      "input_tokens": 1949,
+      "cached_input_tokens": 1420,
+      "output_tokens": 36,
+      "reasoning_tokens": 15
+    },
+    {
+      "id": "C121",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.002,
+      "input_tokens": 1435,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C122",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.696,
+      "input_tokens": 2493,
+      "cached_input_tokens": 1964,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C123",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.295,
+      "input_tokens": 964,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C124",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.636,
+      "input_tokens": 1272,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C125",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.9,
+      "input_tokens": 996,
+      "cached_input_tokens": 0,
+      "output_tokens": 24,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C126",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.554,
+      "input_tokens": 2342,
+      "cached_input_tokens": 1813,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C127",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 3.702,
+      "input_tokens": 1899,
+      "cached_input_tokens": 1370,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C128",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.375,
+      "input_tokens": 1722,
+      "cached_input_tokens": 1193,
+      "output_tokens": 36,
+      "reasoning_tokens": 13
+    },
+    {
+      "id": "C129",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.577,
+      "input_tokens": 1322,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C130",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.739,
+      "input_tokens": 1564,
+      "cached_input_tokens": 1035,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C131",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.528,
+      "input_tokens": 1511,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C132",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.529,
+      "input_tokens": 2225,
+      "cached_input_tokens": 1696,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C133",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.723,
+      "input_tokens": 1317,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C134",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.417,
+      "input_tokens": 883,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C135",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.452,
+      "input_tokens": 1425,
+      "cached_input_tokens": 0,
+      "output_tokens": 24,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C136",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.401,
+      "input_tokens": 1353,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C137",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.741,
+      "input_tokens": 1229,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C138",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.519,
+      "input_tokens": 1462,
+      "cached_input_tokens": 0,
+      "output_tokens": 35,
+      "reasoning_tokens": 14
+    },
+    {
+      "id": "C139",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.139,
+      "input_tokens": 973,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C140",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.534,
+      "input_tokens": 1430,
+      "cached_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C141",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.541,
+      "input_tokens": 2472,
+      "cached_input_tokens": 1943,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C142",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.571,
+      "input_tokens": 1791,
+      "cached_input_tokens": 1262,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C143",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.721,
+      "input_tokens": 995,
+      "cached_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C144",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.636,
+      "input_tokens": 2296,
+      "cached_input_tokens": 1767,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C145",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.653,
+      "input_tokens": 1349,
+      "cached_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C146",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.088,
+      "input_tokens": 1363,
+      "cached_input_tokens": 0,
+      "output_tokens": 31,
+      "reasoning_tokens": 10
+    },
+    {
+      "id": "C147",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.608,
+      "input_tokens": 2184,
+      "cached_input_tokens": 1655,
+      "output_tokens": 19,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C148",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.439,
+      "input_tokens": 1844,
+      "cached_input_tokens": 1315,
+      "output_tokens": 22,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C149",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 1.581,
+      "input_tokens": 1911,
+      "cached_input_tokens": 1382,
+      "output_tokens": 20,
+      "reasoning_tokens": 0
+    },
+    {
+      "id": "C150",
+      "model": "gpt-6.3-astra",
+      "latency_seconds": 2.4,
+      "input_tokens": 1239,
+      "cached_input_tokens": 0,
+      "output_tokens": 30,
+      "reasoning_tokens": 9
+    }
+  ]
+}
