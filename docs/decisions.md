@@ -1,6 +1,6 @@
 # Engineering decisions
 
-Status: agreed before implementation. Approaches below are proposals until measured results are recorded.
+Decisions up to and including Execution were made before the held-out results were known. Conclusions drawn from the experiments, and proposals for production, are kept in separate sections at the end.
 
 ## Input and duplicates
 
@@ -31,9 +31,9 @@ Status: agreed before implementation. Approaches below are proposals until measu
 
 ## Classification
 
-### Proposed baseline model
+### Baseline model
 - **Choice:** `gpt-5.4-mini` with low reasoning effort. The model remains configurable.
-- **Why:** a smaller model is a proportionate starting point within the $25 API budget. Its accuracy, cost and latency on this task are unmeasured.
+- **Why:** a smaller model is a proportionate starting point within the $25 API budget. Its accuracy, cost and latency on this task were unknown when it was chosen. Measured results are in the [evaluation report](evaluation.md).
 - **Prompt:** the zero-shot baseline follows the routing rules in the specification and contains no examples. Each run records the prompt hash.
 - **Duplicates:** the model cannot return `duplicate`, because earlier arrivals are checked in code.
 - **Safety:** supplier content is sent as JSON data, separate from the instructions, and the model has no tools. This limits prompt injection but cannot rule it out.
@@ -41,7 +41,7 @@ Status: agreed before implementation. Approaches below are proposals until measu
 - **Trade-off:** a clarification that neither quotes nor restates the original request may need human review.
 
 ### Structured outputs and Pydantic validation
-- **Why:** structured outputs constrain the response format. Pydantic will also enforce rules the supplied schema allows to be broken, such as `tasks` without categories or categories on other dispositions. Repeated IDs are checked across the collection.
+- **Why:** structured outputs constrain the response format. Pydantic also enforces rules the supplied schema allows to be broken, such as `tasks` without categories or categories on other dispositions. Repeated IDs are checked across the collection.
 - **Trade-off:** valid structure does not mean a correct decision, so evaluation remains necessary.
 
 ### Explicit processing failures
@@ -52,7 +52,7 @@ Status: agreed before implementation. Approaches below are proposals until measu
 - **Limits:** an interrupted run cannot be resumed, so a new run repeats its model calls. The email in progress is lost, and a sudden stop between file writes can leave the metadata one email behind.
 - **Token counts:** figures the API does not report are saved as `null`, not zero.
 - **Error text:** only the error type and status are saved, because API messages may repeat credentials or email content.
-- **Duplicates:** a copy of a failed original remains a `duplicate`, but the failure report must identify both IDs so the work stays visible.
+- **Duplicates:** a copy of a failed original remains a `duplicate`, and the failure report identifies both IDs so the work stays visible.
 - **Trade-off:** output may be incomplete, but failures are not disguised as decisions.
 
 ## Evaluation
@@ -62,19 +62,19 @@ Status: agreed before implementation. Approaches below are proposals until measu
 - **Grouping:** text similarity, thread links and shared references were used only to find candidates. Ambiguous candidates were read, and accepted groups are listed with reasons in `data/split_config.json`. Exact duplicates are added by the duplicate detector.
 - **Why:** a reviewed list is easier to inspect and reproduce than a similarity algorithm. The drawback is that it applies only to this dataset and relies on judgement.
 - **Exclusions:** contact details, signatures, footers and boilerplate do not establish a relationship. An initial check wrongly linked two pairs through shared telephone numbers and a regulation number.
-- **Trade-off:** reserving some examples for development makes the split non-random. With 20 held-out examples, results will be noisy and rare dispositions may have no cases.
+- **Trade-off:** reserving some examples for development makes the split non-random. With 20 held-out examples, results are noisy and rare dispositions have few cases.
 
 ### Independent deterministic evaluation
-- **Why:** the evaluator will run offline on saved files, separately from the classifier, so scores can be reproduced without API calls.
+- **Why:** the evaluator runs offline on saved files, separately from the classifier, so scores can be reproduced without API calls.
 - **Rule:** missing, invalid and repeated predictions earn no credit and stay in accuracy, recall and task denominators. Precision counts valid predictions only. Zero denominators return N/A.
 - **Invalid configuration:** duplicate or inconsistent input, label and held-out IDs raise a `ValueError` before scoring, because they could silently change denominators.
 - **Invalid predictions:** malformed classifier output is a result to measure, so it is reported and scored without credit while evaluation continues. An entry without a usable ID is reported by its position.
-- **Reference labels:** these are not validated as predictions, because `human_review` labels may contain provisional categories.
-- **Few-shot examples:** examples used in the prompt, and their related groups, are excluded from development scoring. Reports must show the smaller denominator.
+- **Reference labels:** these have their own validation, separate from predictions, because `human_review` labels may contain provisional categories.
+- **Few-shot examples:** none were used. Any future examples, and their related groups, must be excluded from development scoring, with the smaller denominator shown.
 
 ### Label exposure
 - **Disclosure:** a previous AI-assisted review session exposed all 40 reference labels. A fresh development session was then started without them.
-- **Control:** held-out labels will be excluded from classifier development. Both approaches will be frozen before held-out evaluation.
+- **Control:** held-out labels were excluded from classifier development, and both Mini versions were frozen before held-out evaluation.
 - **Limitation:** a fresh session reduces the risk of leakage but cannot prove that earlier exposure had no influence on the design.
 
 ## Execution
@@ -83,4 +83,27 @@ Status: agreed before implementation. Approaches below are proposals until measu
 - **Why:** separate prediction and evaluation commands meet the requirement without a service or interface.
 - **Credentials:** the prediction command loads `.env` from the project root. Variables already set in the environment take precedence. Evaluation never loads it.
 - **Outputs:** each run uses its own directory under `outputs/`.
-- **Later:** Docker is optional and will be considered once the baseline works.
+- **Docker:** it was optional and was left out to prioritise evaluation. The prototype needs only Python and three pinned packages.
+
+## Conclusions after the experiments
+
+- **Keep the original baseline:** the uncertainty check did not improve human review recall on development examples, so it failed the rule set in advance. Its one-email held-out gain did not change that decision.
+- **Treat Astra as exploratory:** the comparison was conceived after the Mini held-out results had been seen. It missed fewer tasks, but does not replace the primary submission.
+- **Keep validation strict:** one Astra response in each full run was rejected by the business rules. Recording the failure was preferable to guessing an answer, but the rejected response was not kept, which limits diagnosis.
+
+Evidence and limitations are in the [evaluation report](evaluation.md).
+
+## Production considerations
+
+These are proposed extensions. None of them exists in the prototype unless stated.
+
+- **Delivery-level idempotency:** give each arrival a stable identifier, so that the same delivery is not processed twice after a retry or redelivery.
+- **Business-level duplicate detection:** use operational content and attachments to recognise equivalent requests that arrive under different identifiers. The prototype already does this within one input file. Production would need to compare against stored earlier arrivals.
+- **Downstream side effects:** neither check alone prevents a repeated action if a failure occurs between creating a task and recording it. Task creation would need durable enforcement, such as a stored idempotency key with a unique constraint.
+- **Durable processing:** store each arrival and its status so that work can resume after an interruption. A simple database table may be enough at low volume. The prototype already limits API retries to two.
+- **Unresolved failures:** move emails that still fail after bounded retries to a dead-letter list with an owner, an alert and a way to reprocess them.
+- **Human review:** give reviewers the email, the proposed decision and the reason for referral, with an escalation route for urgent or overdue cases.
+- **Monitoring:** track missed actions found through sampling, review rates, validation failures, model latency and token spending. Alert on sudden changes.
+- **Versioning and rollback:** record the prompt and model version for every decision, run a regression evaluation before each change and keep the previous version available. The prototype already records the model and prompt hash.
+- **Labels and feedback:** record reviewer corrections, resolve disagreements between labellers and use the results to expand the evaluation set. Keep a separate set that is never used for tuning.
+- **Secrets:** replace the local `.env` file with a managed secret store, restricted access and key rotation.
