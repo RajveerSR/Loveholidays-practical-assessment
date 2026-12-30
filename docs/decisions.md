@@ -34,6 +34,9 @@ Status: agreed before implementation. Approaches below are proposals until measu
 ### Proposed baseline model
 - **Choice:** `gpt-5.4-mini` with low reasoning effort. The model remains configurable.
 - **Why:** a smaller model is a proportionate starting point within the $25 API budget. Its accuracy, cost and latency on this task are unmeasured.
+- **Prompt:** the zero-shot baseline follows the routing rules in the specification and contains no examples. Each run records the prompt hash.
+- **Duplicates:** the model cannot return `duplicate`, because earlier arrivals are checked in code.
+- **Safety:** supplier content is sent as JSON data, separate from the instructions, and the model has no tools. This limits prompt injection but cannot rule it out.
 - **Context:** the model receives the current email, metadata, quoted history and attachment text, but no other arrivals.
 - **Trade-off:** a clarification that neither quotes nor restates the original request may need human review.
 
@@ -43,16 +46,23 @@ Status: agreed before implementation. Approaches below are proposals until measu
 
 ### Explicit processing failures
 - **Rule:** if an API call ultimately fails, omit the prediction and record its ID and error. Never convert it to `human_review`.
+- **Retries:** timeouts, connection errors, rate limits and server errors are retried up to twice by the SDK. Refused, truncated or rule-breaking responses are recorded as failures without another attempt.
+- **Interruptions:** results are saved after every email, and each file is replaced only once its new version is fully written. `metadata.json` stays `incomplete` until the run finishes.
+- **Existing results:** a run will not start in a directory that already contains results, whether complete or not.
+- **Limits:** an interrupted run cannot be resumed, so a new run repeats its model calls. The email in progress is lost, and a sudden stop between file writes can leave the metadata one email behind.
+- **Token counts:** figures the API does not report are saved as `null`, not zero.
+- **Error text:** only the error type and status are saved, because API messages may repeat credentials or email content.
 - **Duplicates:** a copy of a failed original remains a `duplicate`, but the failure report must identify both IDs so the work stays visible.
 - **Trade-off:** output may be incomplete, but failures are not disguised as decisions.
 
 ## Evaluation
 
 ### Group-aware split
-- **Target:** about 20 development and 20 evaluation examples, using a fixed seed and keeping related requests and duplicates together.
-- **Grouping:** thread links, operational references and text similarity suggest candidate groups. Similarity thresholds are not proof and need checking.
+- **Result:** 20 development and 20 evaluation examples in 33 groups, assigned with seed 42 and now frozen.
+- **Grouping:** text similarity, thread links and shared references were used only to find candidates. Ambiguous candidates were read, and accepted groups are listed with reasons in `data/split_config.json`. Exact duplicates are added by the duplicate detector.
+- **Why:** a reviewed list is easier to inspect and reproduce than a similarity algorithm. The drawback is that it applies only to this dataset and relies on judgement.
 - **Exclusions:** contact details, signatures, footers and boilerplate do not establish a relationship. An initial check wrongly linked two pairs through shared telephone numbers and a regulation number.
-- **Trade-off:** reserving some examples for development makes the split non-random. With about 20 held-out examples, results will be noisy and rare dispositions may have no cases.
+- **Trade-off:** reserving some examples for development makes the split non-random. With 20 held-out examples, results will be noisy and rare dispositions may have no cases.
 
 ### Independent deterministic evaluation
 - **Why:** the evaluator will run offline on saved files, separately from the classifier, so scores can be reproduced without API calls.
@@ -71,4 +81,6 @@ Status: agreed before implementation. Approaches below are proposals until measu
 
 ### CLI first
 - **Why:** separate prediction and evaluation commands meet the requirement without a service or interface.
+- **Credentials:** the prediction command loads `.env` from the project root. Variables already set in the environment take precedence. Evaluation never loads it.
+- **Outputs:** each run uses its own directory under `outputs/`.
 - **Later:** Docker is optional and will be considered once the baseline works.

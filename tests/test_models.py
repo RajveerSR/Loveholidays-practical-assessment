@@ -1,7 +1,7 @@
 import pytest
 from pydantic import ValidationError
 
-from src.models import Prediction
+from src.models import Prediction, ReferenceLabel
 
 
 def prediction_data(**changes):
@@ -50,3 +50,24 @@ def test_required_fields_cannot_be_omitted(field):
 
     with pytest.raises(ValidationError):
         Prediction.model_validate(data)
+
+
+@pytest.mark.parametrize("categories", [[], ["contracts"]], ids=["none", "provisional"])
+def test_human_review_labels_may_have_provisional_categories(categories):
+    label = ReferenceLabel(id="a", disposition="human_review", categories=categories)
+
+    assert label.categories == categories
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        pytest.param({"disposition": "taks"}, id="unknown-disposition"),
+        pytest.param({"categories": []}, id="task-without-categories"),
+        pytest.param({"disposition": "no_action"}, id="categories-on-no-action"),
+        pytest.param({"disposition": "duplicate"}, id="categories-on-duplicate"),
+    ],
+)
+def test_invalid_labels_are_rejected(changes):
+    with pytest.raises(ValidationError):
+        ReferenceLabel.model_validate(prediction_data(**changes))
