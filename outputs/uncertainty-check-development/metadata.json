@@ -1,0 +1,190 @@
+{
+  "status": "completed",
+  "mode": "development",
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "low",
+  "prompt_variant": "uncertainty_check",
+  "prompt_sha256": "b5f32c352ab752af2d2a147d06f31e7275cdcba9514f7d1a35a2c665e964d858",
+  "started_at": "2026-12-30T12:17:03+00:00",
+  "elapsed_seconds": 17.036,
+  "counts": {
+    "arrivals": 150,
+    "selected": 20,
+    "predictions": 20,
+    "duplicates": 3,
+    "model_calls": 17,
+    "failures": 0
+  },
+  "token_totals": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 0,
+    "output_tokens": 1414,
+    "reasoning_tokens": 1035
+  },
+  "calls_without_token_count": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "duplicates": {
+    "C005": "C004",
+    "C007": "C006",
+    "C032": "C031"
+  },
+  "calls": [
+    {
+      "id": "C004",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.581,
+      "input_tokens": 1101,
+      "cached_input_tokens": 0,
+      "output_tokens": 127,
+      "reasoning_tokens": 105
+    },
+    {
+      "id": "C006",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.611,
+      "input_tokens": 1564,
+      "cached_input_tokens": 0,
+      "output_tokens": 45,
+      "reasoning_tokens": 24
+    },
+    {
+      "id": "C009",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.238,
+      "input_tokens": 1323,
+      "cached_input_tokens": 0,
+      "output_tokens": 109,
+      "reasoning_tokens": 87
+    },
+    {
+      "id": "C016",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.982,
+      "input_tokens": 1351,
+      "cached_input_tokens": 0,
+      "output_tokens": 114,
+      "reasoning_tokens": 93
+    },
+    {
+      "id": "C024",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.067,
+      "input_tokens": 1952,
+      "cached_input_tokens": 0,
+      "output_tokens": 108,
+      "reasoning_tokens": 85
+    },
+    {
+      "id": "C026",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.105,
+      "input_tokens": 1425,
+      "cached_input_tokens": 0,
+      "output_tokens": 41,
+      "reasoning_tokens": 20
+    },
+    {
+      "id": "C031",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.301,
+      "input_tokens": 1697,
+      "cached_input_tokens": 0,
+      "output_tokens": 159,
+      "reasoning_tokens": 137
+    },
+    {
+      "id": "C035",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.748,
+      "input_tokens": 1137,
+      "cached_input_tokens": 0,
+      "output_tokens": 52,
+      "reasoning_tokens": 30
+    },
+    {
+      "id": "C046",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.955,
+      "input_tokens": 1588,
+      "cached_input_tokens": 0,
+      "output_tokens": 103,
+      "reasoning_tokens": 81
+    },
+    {
+      "id": "C092",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.834,
+      "input_tokens": 1224,
+      "cached_input_tokens": 0,
+      "output_tokens": 45,
+      "reasoning_tokens": 22
+    },
+    {
+      "id": "C095",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.731,
+      "input_tokens": 1217,
+      "cached_input_tokens": 0,
+      "output_tokens": 72,
+      "reasoning_tokens": 50
+    },
+    {
+      "id": "C097",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.92,
+      "input_tokens": 847,
+      "cached_input_tokens": 0,
+      "output_tokens": 52,
+      "reasoning_tokens": 30
+    },
+    {
+      "id": "C112",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.871,
+      "input_tokens": 1262,
+      "cached_input_tokens": 0,
+      "output_tokens": 74,
+      "reasoning_tokens": 53
+    },
+    {
+      "id": "C116",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.164,
+      "input_tokens": 2300,
+      "cached_input_tokens": 0,
+      "output_tokens": 139,
+      "reasoning_tokens": 113
+    },
+    {
+      "id": "C133",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.757,
+      "input_tokens": 1317,
+      "cached_input_tokens": 0,
+      "output_tokens": 50,
+      "reasoning_tokens": 27
+    },
+    {
+      "id": "C139",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 0.984,
+      "input_tokens": 973,
+      "cached_input_tokens": 0,
+      "output_tokens": 71,
+      "reasoning_tokens": 49
+    },
+    {
+      "id": "C148",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "latency_seconds": 1.011,
+      "input_tokens": 1844,
+      "cached_input_tokens": 0,
+      "output_tokens": 53,
+      "reasoning_tokens": 29
+    }
+  ]
+}

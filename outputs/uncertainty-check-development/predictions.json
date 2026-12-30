@@ -1,0 +1,129 @@
+[
+  {
+    "id": "C004",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C005",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C006",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C007",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C009",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C016",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C024",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C026",
+    "disposition": "no_action",
+    "categories": []
+  },
+  {
+    "id": "C031",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C032",
+    "disposition": "duplicate",
+    "categories": []
+  },
+  {
+    "id": "C035",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C046",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C092",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  {
+    "id": "C095",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C097",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C112",
+    "disposition": "human_review",
+    "categories": []
+  },
+  {
+    "id": "C116",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  {
+    "id": "C133",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  {
+    "id": "C139",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "C148",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  }
+]
