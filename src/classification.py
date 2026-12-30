@@ -68,6 +68,7 @@ def classify(
     email: Mapping[str, Any],
     model: str = DEFAULT_MODEL,
     reasoning_effort: str = DEFAULT_REASONING_EFFORT,
+    prompt: str = BASELINE_PROMPT,
 ) -> ClassificationResult:
     started = perf_counter()
     response: Any = None
@@ -77,7 +78,7 @@ def classify(
         response = client.responses.create(
             model=model,
             reasoning={"effort": reasoning_effort},
-            instructions=BASELINE_PROMPT,
+            instructions=prompt,
             # JSON encoding keeps supplier text inside its own fields.
             input=json.dumps({name: email[name] for name in EMAIL_FIELDS}, ensure_ascii=False),
             text={

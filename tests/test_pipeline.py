@@ -1,3 +1,4 @@
+import hashlib
 import json
 
 import httpx
@@ -7,6 +8,7 @@ from openai import OpenAI
 from src import pipeline
 from src.classification import ClassificationResult
 from src.models import Prediction
+from src.prompts import PROMPTS
 
 
 def make_email(email_id, body=None):
@@ -358,3 +360,30 @@ def test_unavailable_token_counts_are_distinguished_from_zero(cli, monkeypatch):
         "output_tokens": 0,
         "reasoning_tokens": 2,
     }
+
+
+@pytest.mark.parametrize(
+    ("arguments", "variant"),
+    [
+        pytest.param([], "baseline", id="default"),
+        pytest.param(["--prompt", "baseline"], "baseline", id="baseline"),
+        pytest.param(["--prompt", "uncertainty_check"], "uncertainty_check", id="uncertainty-check"),
+    ],
+)
+def test_prompt_variant_is_sent_and_recorded(cli, arguments, variant):
+    cli([make_email("a")], "--mode", "full", *arguments)
+
+    instructions = json.loads(cli.requests[0].content)["instructions"]
+    metadata = read_output(cli, "metadata.json")
+    assert instructions == PROMPTS[variant]
+    assert metadata["prompt_variant"] == variant
+    assert metadata["prompt_sha256"] == hashlib.sha256(instructions.encode("utf-8")).hexdigest()
+
+
+def test_unknown_prompt_variant_is_rejected_before_any_model_call(cli, capsys):
+    with pytest.raises(SystemExit):
+        cli([make_email("a")], "--mode", "full", "--prompt", "unknown")
+
+    assert "invalid choice: 'unknown'" in capsys.readouterr().err
+    assert cli.requests == []
+    assert not cli.output_dir.exists()

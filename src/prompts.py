@@ -39,3 +39,25 @@ and payment reconciliation.
 whether offers can be combined. Promotion terms belong here even when described as \
 contract changes.
 """
+
+UNCERTAINTY_CHECK = """
+UNCERTAINTY CHECK
+Before choosing a disposition, check:
+- Does the latest message conflict materially with its quoted history or attachments?
+- Is consequential information required to perform the requested action missing?
+- If there are several requests, does any contain an unresolved consequential ambiguity?
+- Does the available information support the proposed action without inventing missing facts?
+If these checks find a consequential problem, rule 1 below applies. Minor omissions that \
+do not affect the requested action do not independently require human_review. Return only \
+the disposition and categories, not the checks.
+"""
+
+DISPOSITION_HEADING = "\nDISPOSITION\n"
+
+PROMPTS = {
+    "baseline": BASELINE_PROMPT,
+    # Built from the baseline so that the added section is the only difference.
+    "uncertainty_check": BASELINE_PROMPT.replace(
+        DISPOSITION_HEADING, UNCERTAINTY_CHECK + DISPOSITION_HEADING
+    ),
+}

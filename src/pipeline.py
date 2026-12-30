@@ -23,7 +23,7 @@ from src.classification import (
 from src.deduplication import find_duplicates
 from src.files import read_partition, read_records, repeated_ids, write_json
 from src.models import Email, Prediction
-from src.prompts import BASELINE_PROMPT
+from src.prompts import PROMPTS
 
 ENV_FILE = Path(__file__).resolve().parent.parent / ".env"
 OUTPUT_FILES = ("predictions.json", "failures.json", "metadata.json")
@@ -105,6 +105,7 @@ def main(arguments: Sequence[str] | None = None) -> None:
     )
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--reasoning-effort", default=DEFAULT_REASONING_EFFORT)
+    parser.add_argument("--prompt", choices=tuple(PROMPTS), default="baseline")
     options = parser.parse_args(arguments)
 
     output_paths = [options.output_dir / name for name in OUTPUT_FILES]
@@ -129,11 +130,13 @@ def main(arguments: Sequence[str] | None = None) -> None:
         raise SystemExit("Run not started: set OPENAI_API_KEY in .env or the environment")
     client = create_client()
 
+    prompt = PROMPTS[options.prompt]
     settings = {
         "mode": options.mode,
         "model": options.model,
         "reasoning_effort": options.reasoning_effort,
-        "prompt_sha256": hashlib.sha256(BASELINE_PROMPT.encode("utf-8")).hexdigest(),
+        "prompt_variant": options.prompt,
+        "prompt_sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
         "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
     started = perf_counter()
@@ -148,7 +151,9 @@ def main(arguments: Sequence[str] | None = None) -> None:
     try:
         result = run(
             emails,
-            lambda email: classify(client, email, options.model, options.reasoning_effort),
+            lambda email: classify(
+                client, email, options.model, options.reasoning_effort, prompt
+            ),
             set(selected_ids),
             save,
         )

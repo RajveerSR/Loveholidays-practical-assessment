@@ -338,3 +338,11 @@ def test_missing_model_name_falls_back_to_the_requested_model():
 
     assert result.prediction.disposition == "no_action"
     assert result.call["model"] == "gpt-5.4-mini"
+
+
+def test_supplied_prompt_replaces_only_the_instructions():
+    _, [baseline] = classify(response_body(routing("no_action")))
+    _, [variant] = classify(response_body(routing("no_action")), prompt="Other instructions")
+
+    assert variant["instructions"] == "Other instructions"
+    assert variant | {"instructions": baseline["instructions"]} == baseline

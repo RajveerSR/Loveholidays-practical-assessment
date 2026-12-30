@@ -1,6 +1,6 @@
 # Evaluation methodology
 
-Status: the split is frozen. No model results exist yet.
+Status: the split is frozen and the development baseline has been measured. The improved version and the held-out set have not been run.
 
 ## Development and evaluation split
 
@@ -46,6 +46,55 @@ Every metric reports a count, denominator and percentage, or N/A when the denomi
 3. Freeze both versions before viewing any held-out result.
 4. Score both on the same held-out IDs, with the same preceding arrivals available for duplicate detection.
 5. Report the metrics alongside the number of emails that improved and worsened. Do not make further changes based on held-out results.
+
+## Development baseline: measured results
+
+One run on 20 development examples, using `gpt-5.4-mini`, low reasoning effort and the `baseline` prompt. The full output is in `outputs/baseline-development`.
+
+| Metric | Count | Result |
+| --- | ---: | ---: |
+| Routing accuracy | 17/20 | 85.0% |
+| Exact task match | 11/13 | 84.6% |
+| Missed work | 1/13 | 7.7% |
+| Review referrals | 0/13 | 0.0% |
+| Duplicate precision | 3/3 | 100.0% |
+| Duplicate recall | 3/3 | 100.0% |
+| Human review precision | 1/1 | 100.0% |
+| Human review recall | 1/3 | 33.3% |
+
+The run made 17 model calls with no failures and took 23.1 seconds. It used 22,252 input tokens and 1,453 output tokens, including 1,070 reasoning tokens. Median call latency was 1.06 seconds.
+
+**Observed errors:** four emails were wrong, including one with the correct disposition but an extra category.
+
+| Email | Expected | Predicted | Pattern |
+| --- | --- | --- | --- |
+| C016 | `human_review` | `no_action` | The latest message conflicts with the attachment |
+| C024 | `human_review` | `tasks` | A clear request hides missing details needed to act |
+| C026 | `tasks` | `no_action` | A forwarded invoice was not treated as work |
+| C004 | `tasks` | `tasks` | `contracts` was added to a promotion change |
+
+## Controlled experiment: uncertainty check
+
+**Hypothesis:** an explicit check for consequential uncertainty will improve human review recall without materially increasing unnecessary referrals or reducing task accuracy.
+
+**Change:** the `uncertainty_check` prompt adds one section before the disposition rules. It asks the model to check for material conflicts, missing consequential information, unresolved ambiguity and unsupported assumptions. It also says that minor omissions do not require review. The rest of the prompt is identical to the baseline.
+
+**Controlled variables:** model, reasoning effort, email content, output schema, duplicate detection, validation, development examples and scoring. Neither prompt contains few-shot examples.
+
+**Expectations, not results:** the change targets C016 and C024. It is not designed to fix C026 or C004. The main risk is that clear tasks are referred for review.
+
+**Decision rule, set before the run:** adopt the change only if all of these hold on the development examples:
+
+- human review recall improves from 1/3
+- missed work does not rise above 1/13
+- exact task match does not fall below 11/13
+- there is no more than one additional false-positive human review referral (the baseline had none), and there are zero processing failures.
+
+Any additional unnecessary referral will be reported.
+
+**Interpretation:** only three development examples need review, so one email changes recall by 33.3 percentage points. The change was also chosen using these errors, which favours it on development data. Model output can vary between runs, so a small difference may be noise.
+
+**Improved results:** not yet measured.
 
 ## Few-shot examples
 
