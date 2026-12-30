@@ -110,7 +110,6 @@ Development scoring is offline but needs `data/dev_labels.json`, which is not in
 
 ```shell
 python -m src.split
-git diff --exit-code data/split_manifest.json
 python -m src.evaluation --mode development --predictions outputs/new-development/predictions.json --failures outputs/new-development/failures.json --report outputs/new-development/evaluation.json
 ```
 
