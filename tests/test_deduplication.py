@@ -194,3 +194,13 @@ def test_changed_operational_url_is_distinct_even_with_subscription_footer():
     ]
 
     assert deduplication.find_duplicates(emails) == {}
+
+
+def test_operational_url_on_the_line_after_an_unsubscribe_notice_is_preserved():
+    body = "Reply STOP to unsubscribe\nhttps://hotel.example/contracts/{contract}"
+    emails = [
+        make_email("first", body=body.format(contract="100")),
+        make_email("second", body=body.format(contract="101")),
+    ]
+
+    assert deduplication.find_duplicates(emails) == {}

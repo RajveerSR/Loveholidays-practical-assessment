@@ -226,3 +226,55 @@ def test_only_held_out_labelled_records_are_scored():
     assert_metric(report, "duplicate_precision", 1, 1, 100)
     assert_metric(report, "duplicate_recall", 1, 1, 100)
     assert report["integrity"]["extra"] == []
+
+
+@pytest.mark.parametrize(
+    "malformed",
+    [
+        pytest.param("not an object", id="not-an-object"),
+        pytest.param(None, id="null"),
+        pytest.param({"disposition": "no_action", "categories": []}, id="missing-id"),
+        pytest.param({"id": ["a"], "disposition": "no_action", "categories": []}, id="non-string-id"),
+    ],
+)
+def test_prediction_without_a_usable_id_is_reported_by_position(malformed):
+    labels = [record("a", "no_action"), record("b", "no_action")]
+
+    report = evaluate([record("a", "no_action"), malformed], labels)
+
+    assert report["integrity"]["invalid"] == ["<no valid id at position 1>"]
+    assert report["integrity"]["missing"] == ["b"]
+    assert_metric(report, "routing_accuracy", 1, 2, 50)
+
+
+@pytest.mark.parametrize("blank_id", ["", " \t\n"], ids=["empty", "whitespace"])
+def test_prediction_with_a_blank_id_is_reported_by_position(blank_id):
+    labels = [record("a", "no_action")]
+
+    report = evaluate([record("a", "no_action"), record(blank_id, "no_action")], labels)
+
+    assert report["integrity"] == {
+        "missing": [],
+        "extra": [],
+        "repeated": [],
+        "invalid": ["<no valid id at position 1>"],
+    }
+    assert_metric(report, "routing_accuracy", 1, 1, 100)
+
+
+@pytest.mark.parametrize(
+    ("label_ids", "input_ids", "held_out_ids", "message"),
+    [
+        pytest.param(["a"], ["a", "b", "b"], ["a"], "Duplicate input IDs: b", id="duplicate-input"),
+        pytest.param(["a", "a"], ["a"], ["a"], "Duplicate reference label IDs: a", id="duplicate-label"),
+        pytest.param(["a"], ["a"], ["a", "a"], "Duplicate held-out IDs: a", id="duplicate-held-out"),
+        pytest.param(["a"], ["a", "b"], ["a", "b"], "Held-out IDs without reference labels: b", id="held-out-unlabelled"),
+        pytest.param(["a"], ["a"], ["a", "x"], "Held-out IDs not in input IDs: x", id="held-out-not-in-input"),
+        pytest.param(["a", "x"], ["a"], ["a"], "Reference label IDs not in input IDs: x", id="label-not-in-input"),
+    ],
+)
+def test_invalid_evaluation_configuration_raises(label_ids, input_ids, held_out_ids, message):
+    labels = [record(email_id, "no_action") for email_id in label_ids]
+
+    with pytest.raises(ValueError, match=message):
+        evaluate([record("a", "no_action")], labels, input_ids, held_out_ids)
