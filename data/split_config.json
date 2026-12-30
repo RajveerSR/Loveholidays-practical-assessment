@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "reserved_development_ids": ["C004", "C005", "C031", "C032"],
+  "groups": [
+    {"reason": "Same hotel stop sale notice with overlapping dates", "ids": ["C013", "C014"]},
+    {"reason": "Same promotion sent through two contacts on one day", "ids": ["C018", "C019"]},
+    {"reason": "Successive stop sale notices for one hotel with near-identical text", "ids": ["C020", "C021"]},
+    {"reason": "Successive offers for one hotel in the same format", "ids": ["C022", "C150"]},
+    {"reason": "Successive offers for one resort in the same format", "ids": ["C023", "C036"]},
+    {"reason": "Successive minimum stay updates for one hotel with near-identical text", "ids": ["C033", "C047"]},
+    {"reason": "Successive minimum stay notices for one hotel group in the same format", "ids": ["C035", "C054", "C096", "C103", "C106", "C113", "C118", "C121", "C129"]},
+    {"reason": "Invoices from one hotel in the same format", "ids": ["C037", "C090", "C091"]},
+    {"reason": "Same supplier discussion of estimated 2026-27 and 2027 rates", "ids": ["C039", "C041", "C043"]},
+    {"reason": "Same supplier thread about opening 2027 sales", "ids": ["C044", "C055"]},
+    {"reason": "Meeting invitation and its reminder", "ids": ["C051", "C068"]},
+    {"reason": "Successive status reports and the same contract query for one hotel", "ids": ["C075", "C094"]},
+    {"reason": "Same cancellation policy update in Spanish and English", "ids": ["C083", "C084"]},
+    {"reason": "Same thread about new properties for one supplier", "ids": ["C101", "C102"]},
+    {"reason": "Same rate update thread", "ids": ["C123", "C124"]},
+    {"reason": "Same connection support case", "ids": ["C130", "C131", "C137"]},
+    {"reason": "Same 2027 cancellation policies with matching date ranges", "ids": ["C142", "C149"]}
+  ]
+}

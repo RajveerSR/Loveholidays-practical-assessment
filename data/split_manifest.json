@@ -1,0 +1,258 @@
+{
+  "seed": 42,
+  "counts": {
+    "development": 20,
+    "evaluation": 20
+  },
+  "development_ids": [
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C009",
+    "C016",
+    "C024",
+    "C026",
+    "C031",
+    "C032",
+    "C035",
+    "C046",
+    "C092",
+    "C095",
+    "C097",
+    "C112",
+    "C116",
+    "C133",
+    "C139",
+    "C148"
+  ],
+  "evaluation_ids": [
+    "C001",
+    "C002",
+    "C008",
+    "C010",
+    "C011",
+    "C017",
+    "C028",
+    "C037",
+    "C090",
+    "C091",
+    "C040",
+    "C048",
+    "C057",
+    "C058",
+    "C104",
+    "C105",
+    "C109",
+    "C110",
+    "C119",
+    "C128"
+  ],
+  "groups": [
+    {
+      "ids": [
+        "C001",
+        "C002"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C004",
+        "C005"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C006",
+        "C007"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C008"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C009"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C010"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C011"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C016"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C017"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C024"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C026"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C028"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C031",
+        "C032"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C035"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C037",
+        "C090",
+        "C091"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C040"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C046"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C048"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C057",
+        "C058"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C092"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C095"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C097"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C104"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C105"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C109"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C110"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C112"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C116"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C119"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C128"
+      ],
+      "partition": "evaluation"
+    },
+    {
+      "ids": [
+        "C133"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C139"
+      ],
+      "partition": "development"
+    },
+    {
+      "ids": [
+        "C148"
+      ],
+      "partition": "development"
+    }
+  ]
+}

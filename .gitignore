@@ -34,5 +34,8 @@ data/emails/
 data/emails.json
 data/labelled_examples.json
 
+# Generated reference labels
+data/dev_labels.json
+
 # Logs
 *.log
